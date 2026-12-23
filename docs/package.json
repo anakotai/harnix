@@ -11,8 +11,7 @@
   },
   "dependencies": {
     "@astrojs/starlight": "^0.42.0",
-    "astro": "^7.4.7",
-    "sharp": "^0.35.5"
+    "astro": "^7.4.7"
   },
   "packageManager": "pnpm@12.16.1"
 }
